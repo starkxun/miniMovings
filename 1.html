@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lottie Test</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #3b2bd3; /* 接近 cargowise 的蓝紫色 */
+      height: 100%;
+    }
+
+    #lottie {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="lottie"></div>
+
+  <!-- Lottie Web -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
+
+  <script>
+    lottie.loadAnimation({
+      container: document.getElementById('lottie'),
+      renderer: 'svg',      // 先用 svg，最稳
+      loop: true,
+      autoplay: true,
+      path: './leading-operating-system.json'
+    });
+  </script>
+
+</body>
+</html>
